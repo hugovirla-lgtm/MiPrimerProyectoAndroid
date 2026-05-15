@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.aimas.miprimerproyecto.app-merged_res-31:/layout-land_activity_main.xml.flat",
+        "source": "com.aimas.miprimerproyecto.app-main-33:/layout-land/activity_main.xml"
+    },
+    {
+        "merged": "com.aimas.miprimerproyecto.app-merged_res-31:/layout-television_activity_main.xml.flat",
+        "source": "com.aimas.miprimerproyecto.app-main-33:/layout-television/activity_main.xml"
+    },
+    {
+        "merged": "com.aimas.miprimerproyecto.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.aimas.miprimerproyecto.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aimas.miprimerproyecto.app-merged_res-31:/drawable-nodpi_background.9.png.flat",
+        "source": "com.aimas.miprimerproyecto.app-main-33:/drawable-nodpi/background.9.png"
+    },
+    {
+        "merged": "com.aimas.miprimerproyecto.app-merged_res-31:/layout-sw600dp_activity_main.xml.flat",
+        "source": "com.aimas.miprimerproyecto.app-main-33:/layout-sw600dp/activity_main.xml"
+    }
+]

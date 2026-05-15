@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.aimas.miprimerproyecto.app-mergeDebugResources-29:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "/Users/hugovirla/Desktop/MiPrimerProyectoAndroid/app/src/main/res/values-en/strings.xml",
+                    "from": {
+                        "startLines": "2,4,3",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,169,117",
+                        "endColumns": "61,46,51",
+                        "endOffsets": "112,211,164"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,117,164",
+                        "endColumns": "61,46,51",
+                        "endOffsets": "112,159,211"
+                    }
+                }
+            ]
+        }
+    ]
+}
